@@ -1,0 +1,49 @@
+/* ── Symlink: valid ── */
+.symlink-indicator-link {
+	font-style: italic;
+	color: var(--text-accent) !important;
+}
+
+.symlink-indicator-link .nav-file-title-content,
+.symlink-indicator-link .nav-folder-title-content {
+	font-style: italic;
+	color: var(--text-accent) !important;
+}
+
+/* ── Symlink: broken ── */
+.symlink-indicator-broken {
+	font-style: italic;
+	color: var(--color-red) !important;
+}
+
+.symlink-indicator-broken .nav-file-title-content,
+.symlink-indicator-broken .nav-folder-title-content {
+	font-style: italic;
+	color: var(--color-red) !important;
+}
+
+/* ── Icon ── */
+.symlink-indicator-icon {
+	display: inline-flex;
+	align-items: center;
+	margin-right: 4px;
+	flex-shrink: 0;
+}
+
+.symlink-indicator-icon svg {
+	width: 14px;
+	height: 14px;
+}
+
+.symlink-indicator-link .symlink-indicator-icon {
+	color: var(--text-accent);
+}
+
+.symlink-indicator-broken .symlink-indicator-icon {
+	color: var(--color-red);
+}
+
+/* ── Tooltip ── */
+.symlink-indicator-tooltip {
+	position: relative;
+}

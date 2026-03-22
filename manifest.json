@@ -1,0 +1,9 @@
+{
+	"id": "symlink-indicator",
+	"name": "Symlink Indicator",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Visually distinguishes symlinked files and folders in the file explorer with icons, styling, and tooltips.",
+	"author": "Kamil Buczel",
+	"isDesktopOnly": true
+}

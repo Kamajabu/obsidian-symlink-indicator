@@ -1,0 +1,19 @@
+{
+	"name": "obsidian-symlink-indicator",
+	"version": "1.0.0",
+	"description": "Visually distinguishes symlinked files and folders in the file explorer.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "node esbuild.config.mjs production"
+	},
+	"keywords": ["obsidian", "symlink", "file-explorer"],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"esbuild": "^0.24.0",
+		"obsidian": "latest",
+		"typescript": "^5.6.0",
+		"tslib": "^2.7.0"
+	}
+}
