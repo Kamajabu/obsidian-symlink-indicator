@@ -4,6 +4,18 @@ An [Obsidian](https://obsidian.md) plugin that visually distinguishes symlinked 
 
 ![Desktop only](https://img.shields.io/badge/desktop-only-orange)
 
+## Why?
+
+Symlinks are a powerful way to pull external content into your vault — project notes, AI tool configs, shared references across repos — without duplicating files. But Obsidian gives no visual indication that a file or folder is a symlink. You can't tell what lives in your vault and what's linked from elsewhere.
+
+This becomes a problem when you:
+- Accidentally edit a symlinked file thinking it's local
+- Can't remember which folders point outside the vault
+- Need to find the actual location of a linked file on disk
+- Have broken symlinks after moving or deleting the target
+
+Symlink Indicator makes all of this visible at a glance.
+
 ## Features
 
 - **Visual indicators** — symlinked items appear in italic with accent color
